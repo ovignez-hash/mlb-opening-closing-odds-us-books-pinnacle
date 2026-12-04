@@ -9,7 +9,7 @@ Caesars, BetRivers, BetOnline, theScore, Fanatics and Hard Rock, with Pinnacle, 
 Moneyline, run line and total, plus Pinnacle's team totals: **the opening and the closing price, each with the time it
 was recorded**.
 
-→ **[Get the full archive](https://sportsdataolivier.gumroad.com/l/vjrnqv?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=hero)** — 18,242 games, March 2019 to the 2026 World Series · also on [Whop](https://whop.com/oliviersportsdata/mlb-opening-closing-odds-9-us-books-pinnacle-2019-2026/?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=whop_hero)
+→ **[Get the full archive on Whop](https://whop.com/oliviersportsdata/mlb-opening-closing-odds-9-us-books-pinnacle-2019-2026/?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=whop_hero)** — 18,242 games, March 2019 to the 2026 World Series · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/vjrnqv?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=hero)
 
 This sample is cut from the full file: the same 294 columns, the rows copied byte for byte, 26 of the 18,242 games.
 
@@ -167,9 +167,9 @@ printed PASS or FAIL, all but what the file cannot show (the counts of prices le
 | Files | 1 CSV + README | 1 CSV + README |
 
 Once a year, after the World Series, the file adds the completed season. The 2027 season comes month by month with the
-[MLB US books monthly updates](https://sportsdataolivier.gumroad.com/l/dyslux?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=monthly): each month's games, same 294 columns, ready to append.
+[MLB US books monthly updates](https://whop.com/oliviersportsdata/mlb-opening-closing-odds-us-books-monthly-updates/?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=whop_monthly) (also on [Gumroad](https://sportsdataolivier.gumroad.com/l/dyslux?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=monthly)): each month's games, same 294 columns, ready to append.
 
-→ **[Get the full archive](https://sportsdataolivier.gumroad.com/l/vjrnqv?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=footer)** · also on [Whop](https://whop.com/oliviersportsdata/mlb-opening-closing-odds-9-us-books-pinnacle-2019-2026/?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=whop_footer)
+→ **[Get the full archive on Whop](https://whop.com/oliviersportsdata/mlb-opening-closing-odds-9-us-books-pinnacle-2019-2026/?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=whop_footer)** · also on [Gumroad](https://sportsdataolivier.gumroad.com/l/vjrnqv?utm_source=github&utm_medium=readme&utm_campaign=mlb_us&utm_content=footer)
 
 ---
 
